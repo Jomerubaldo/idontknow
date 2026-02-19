@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="function.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="icon" type="image/x-icon" href="#" />
+    <title>TodoList</title>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <header>
+        <h1>TODO LIST</h1>
+      </header>
+
+      <section class="input-section">
+        <div class="input-group">
+          <label class="input-label">
+            <span class="input-label-text">New Task</span>
+            <!--CONFUSING PART FORM ELEMENT-->
+            <form class="input-row" id="todoForm">
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="inputTodo"
+                  placeholder="Input task here..."
+                />
+              </div>
+              <button id="buttonTodoAdd"><span>+ Create</span></button>
+            </form>
+          </label>
+        </div>
+      </section>
+
+      <main>
+        <div class="task-list-header">
+          <h3 class="task-list-title">
+            <p>Ongoing Tasks</p>
+          </h3>
+          <p class="task-list-title">3tasks</p>
+        </div>
+        <!-- LIST ITEMS -->
+        <div id="listTodo"></div>
+      </main>
+    </div>
+  </body>
+</html>
